@@ -15802,6 +15802,15 @@ document.addEventListener("DOMContentLoaded", () => {
                 backgroundColor: "#3A86FF",
                 borderColor: "#3A86FF",
                 textColor: "#fff",
+            },
+            {
+                id: "40",
+                start: "2026-12-31T08:00:00",
+                title: "Apartamento 11",
+                allDay: true,
+                backgroundColor: "#3A86FF",
+                borderColor: "#3A86FF",
+                textColor: "#fff",
             }
         ],
         themeSystem: "standard",
